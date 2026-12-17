@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#4b5563"/>
+    </marker>
+    <style>
+      .bar{fill:#e8f6ee;stroke:#1f9d55;stroke-width:1.5}
+      .card{fill:#fff;stroke:#b9c2cc;stroke-width:1.5}
+      .head{fill:#1f9d55}
+      .ht{fill:#fff;font-size:18px;font-weight:600;text-anchor:middle}
+      .hs{fill:#e3f4ea;font-size:13px;text-anchor:middle}
+      .t{fill:#1f2937;font-size:18px;font-weight:600;text-anchor:middle}
+      .i{fill:#374151;font-size:14px;text-anchor:middle}
+      .ln{stroke:#4b5563;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+
+  <rect class="bar" x="40" y="24" width="1120" height="64" rx="12"/>
+  <text class="t" x="600" y="63">平台服务 · 智能体 · 开放接口</text>
+
+  <line class="ln" x1="167" y1="88" x2="167" y2="134" marker-start="url(#s)" marker-end="url(#a)"/>
+  <line class="ln" x1="455" y1="88" x2="455" y2="134" marker-start="url(#s)" marker-end="url(#a)"/>
+  <line class="ln" x1="745" y1="88" x2="745" y2="134" marker-start="url(#s)" marker-end="url(#a)"/>
+  <line class="ln" x1="1033" y1="88" x2="1033" y2="134" marker-start="url(#s)" marker-end="url(#a)"/>
+
+  <!-- 时序数据库 -->
+  <rect class="card" x="40" y="136" width="255" height="250" rx="12"/>
+  <path class="head" d="M52,136 H283 A12,12 0 0 1 295,148 V206 H40 V148 A12,12 0 0 1 52,136 z"/>
+  <text class="ht" x="167" y="168">时序数据库</text>
+  <text class="hs" x="167" y="192">分布式部署</text>
+  <text class="i" x="167" y="246">全部观测数据</text>
+  <text class="i" x="167" y="280">三副本冗余</text>
+  <text class="i" x="167" y="314">高压缩比存储</text>
+  <text class="i" x="167" y="348">流式入库与直连采集写入</text>
+
+  <!-- 关系型数据库 -->
+  <rect class="card" x="328" y="136" width="255" height="250" rx="12"/>
+  <path class="head" d="M340,136 H571 A12,12 0 0 1 583,148 V206 H328 V148 A12,12 0 0 1 340,136 z"/>
+  <text class="ht" x="455" y="168">关系型数据库</text>
+  <text class="hs" x="455" y="192">业务数据</text>
+  <text class="i" x="455" y="246">站点、设备、用户与权限</text>
+  <text class="i" x="455" y="280">告警、报表与简报记录</text>
+  <text class="i" x="455" y="314">智能体对话记录</text>
+  <text class="i" x="455" y="348">开放接口密钥与访问日志</text>
+
+  <!-- 缓存数据库 -->
+  <rect class="card" x="617" y="136" width="255" height="250" rx="12"/>
+  <path class="head" d="M629,136 H860 A12,12 0 0 1 872,148 V206 H617 V148 A12,12 0 0 1 629,136 z"/>
+  <text class="ht" x="745" y="168">缓存数据库</text>
+  <text class="hs" x="745" y="192">内存读写</text>
+  <text class="i" x="745" y="246">用户与字典缓存</text>
+  <text class="i" x="745" y="280">设备实时状态</text>
+  <text class="i" x="745" y="314">接口限流</text>
+  <text class="i" x="745" y="348">视频服务注册</text>
+
+  <!-- 对象存储 -->
+  <rect class="card" x="905" y="136" width="255" height="250" rx="12"/>
+  <path class="head" d="M917,136 H1148 A12,12 0 0 1 1160,148 V206 H905 V148 A12,12 0 0 1 917,136 z"/>
+  <text class="ht" x="1033" y="168">对象存储</text>
+  <text class="hs" x="1033" y="192">非结构化文件</text>
+  <text class="i" x="1033" y="246">物候相机图像</text>
+  <text class="i" x="1033" y="280">点云原始文件与计算结果</text>
+  <text class="i" x="1033" y="314">站点与用户图片</text>
+</svg>

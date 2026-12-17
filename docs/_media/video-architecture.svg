@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+    <style>
+      .dev{fill:#fff;stroke:#b9c2cc;stroke-width:1.5}
+      .svc{fill:#e8f6ee;stroke:#1f9d55;stroke-width:1.5}
+      .db{fill:#fff;stroke:#1f9d55;stroke-width:1.5}
+      .cli{fill:#f6f8fa;stroke:#b9c2cc;stroke-width:1.5}
+      .t{fill:#1f2937;font-size:18px;font-weight:600;text-anchor:middle}
+      .s{fill:#6b7280;font-size:13px;text-anchor:middle}
+      .lm{fill:#4b5563;font-size:13px;text-anchor:middle}
+      .ln{stroke:#4b5563;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+
+  <!-- 前端设备 -->
+  <rect class="dev" x="40" y="60" width="170" height="70" rx="10"/><text class="t" x="125" y="102">摄像头</text>
+  <rect class="dev" x="40" y="160" width="170" height="70" rx="10"/><text class="t" x="125" y="202">摄像头</text>
+  <rect class="dev" x="40" y="260" width="170" height="70" rx="10"/><text class="t" x="125" y="302">NVR</text>
+
+  <path class="ln" d="M210,95 C270,95 280,175 338,185" marker-end="url(#a)"/>
+  <line class="ln" x1="210" y1="195" x2="338" y2="195" marker-end="url(#a)"/>
+  <path class="ln" d="M210,295 C270,295 280,215 338,205" marker-end="url(#a)"/>
+  <text class="lm" x="275" y="120">SIP</text>
+  <text class="lm" x="275" y="282">SIP</text>
+
+  <!-- 服务 -->
+  <rect class="svc" x="340" y="150" width="230" height="90" rx="12"/>
+  <text class="t" x="455" y="190">信令服务</text>
+  <text class="s" x="455" y="216">GB28181 设备注册与控制</text>
+
+  <rect class="db" x="660" y="150" width="190" height="90" rx="12"/>
+  <text class="t" x="755" y="190">缓存数据库</text>
+  <text class="s" x="755" y="216">服务注册与发现</text>
+
+  <rect class="svc" x="940" y="150" width="220" height="90" rx="12"/>
+  <text class="t" x="1050" y="190">流媒体服务</text>
+  <text class="s" x="1050" y="216">拉流 · 转码 · 分发</text>
+
+  <line class="ln" x1="570" y1="195" x2="658" y2="195" marker-end="url(#a)"/>
+  <text class="lm" x="614" y="184">注册</text>
+  <line class="ln" x1="940" y1="195" x2="852" y2="195" marker-end="url(#a)"/>
+  <text class="lm" x="896" y="184">注册</text>
+
+  <!-- 客户端 -->
+  <rect class="cli" x="340" y="380" width="820" height="80" rx="12"/>
+  <text class="t" x="750" y="418">浏览器</text>
+  <text class="s" x="750" y="442">无需安装插件，网页直接播放</text>
+
+  <line class="ln" x1="455" y1="380" x2="455" y2="242" marker-end="url(#a)"/>
+  <text class="lm" x="500" y="316">HTTP(S)</text>
+  <line class="ln" x1="1050" y1="240" x2="1050" y2="378" marker-end="url(#a)"/>
+  <text class="lm" x="940" y="306">WS-FLV · HTTP-FLV</text>
+  <text class="lm" x="940" y="326">RTMP · RTSP</text>
+</svg>

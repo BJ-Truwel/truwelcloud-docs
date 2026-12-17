@@ -9,10 +9,10 @@ description: TruwelCloud 系统要求
 ---
 
 - JRE >= 1.8
-- MySQL >= 5.7
-- Redis >= 7.0.0
-- Kafka = 2.8.1
-- Zookeeper = 3.5.9
+- 关系型数据库 >= 5.7
+- 缓存数据库 >= 7.0.0
+- 消息队列 = 2.8.1
+- 分布式协调服务 = 3.5.9
 - MQTT Broker = 4.3.12.7
 - 时序数据库 >= 3.4.0.0
 - 8GiB 内存

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M10,0 L0,5 L10,10 z" fill="#4b5563"/>
+    </marker>
+    <style>
+      .frame{fill:#f6f8fa;stroke:#c3cad3;stroke-width:1.5;stroke-dasharray:8 6}
+      .box{fill:#fff;stroke:#b9c2cc;stroke-width:1.5}
+      .user{fill:#e8f6ee;stroke:#1f9d55;stroke-width:1.5}
+      .llm{fill:#efecfb;stroke:#6d5bd0;stroke-width:1.5}
+      .tool{fill:#fdf3e3;stroke:#d98a1c;stroke-width:1.5}
+      .store{fill:#fff;stroke:#b9c2cc;stroke-width:1.5;stroke-dasharray:5 4}
+      .t{fill:#1f2937;font-size:18px;font-weight:600;text-anchor:middle}
+      .s{fill:#6b7280;font-size:13px;text-anchor:middle}
+      .l{fill:#4b5563;font-size:13px}
+      .lm{fill:#4b5563;font-size:13px;text-anchor:middle}
+      .ln{stroke:#4b5563;stroke-width:1.6;fill:none}
+      .dash{stroke:#9aa3ad;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+    </style>
+  </defs>
+
+  <!-- 用户 -->
+  <rect class="user" x="40" y="100" width="150" height="96" rx="12"/>
+  <text class="t" x="115" y="140">用户</text>
+  <text class="s" x="115" y="166">Web 端 · 小程序</text>
+
+  <!-- 智能体循环 -->
+  <rect class="frame" x="240" y="40" width="700" height="560" rx="16"/>
+  <text x="264" y="74" fill="#1f2937" font-size="18" font-weight="600">Harness 智能体循环</text>
+
+  <rect class="box" x="290" y="100" width="260" height="96" rx="12"/>
+  <text class="t" x="420" y="134">上下文组装</text>
+  <text class="s" x="420" y="158">系统提示 · 可访问的数据表索引</text>
+  <text class="s" x="420" y="178">最近对话 · @ 指定的数据表</text>
+
+  <rect class="llm" x="640" y="100" width="260" height="96" rx="12"/>
+  <text class="t" x="770" y="134">大模型</text>
+  <text class="s" x="770" y="158">通用接口 · 模型可替换</text>
+  <text class="s" x="770" y="178">推理 · 规划 · 生成</text>
+
+  <rect class="tool" x="640" y="280" width="260" height="150" rx="12"/>
+  <text class="t" x="770" y="314">工具调用</text>
+  <text class="s" x="770" y="342">查询：站点 · 设备 · 字段 · 数据</text>
+  <text class="s" x="770" y="364">分析：异常 · 相关 · 周期 · 极值</text>
+  <text class="s" x="770" y="386">对比：历年同期 · 多序列</text>
+  <text class="s" x="770" y="408">数据下载 · 产品资料检索</text>
+
+  <rect class="store" x="290" y="490" width="260" height="84" rx="12"/>
+  <text class="t" x="420" y="526">会话记忆</text>
+  <text class="s" x="420" y="552">对话与消息记录</text>
+
+  <rect class="store" x="640" y="490" width="260" height="84" rx="12"/>
+  <text class="t" x="770" y="526">观测数据</text>
+  <text class="s" x="770" y="552">只读查询 · 按用户权限过滤</text>
+
+  <!-- 输出 -->
+  <rect class="user" x="990" y="100" width="170" height="96" rx="12"/>
+  <text class="t" x="1075" y="134">输出整理</text>
+  <text class="s" x="1075" y="158">正文 · 图表 · 下载</text>
+  <text class="s" x="1075" y="178">追问建议</text>
+
+  <!-- 主流程 -->
+  <line class="ln" x1="190" y1="148" x2="288" y2="148" marker-end="url(#a)"/>
+  <text class="lm" x="240" y="138">① 提问</text>
+
+  <line class="ln" x1="550" y1="148" x2="638" y2="148" marker-end="url(#a)"/>
+  <text class="lm" x="595" y="138">② 组装</text>
+
+  <line class="ln" x1="770" y1="196" x2="770" y2="278" marker-end="url(#a)"/>
+  <text class="l" x="782" y="243">③ 规划并调用工具</text>
+
+  <path class="ln" d="M640,355 H470 V198" marker-end="url(#a)"/>
+  <text class="lm" x="555" y="345">④ 结果回填</text>
+  <text class="lm" x="555" y="375">多轮迭代</text>
+
+  <line class="ln" x1="900" y1="148" x2="988" y2="148" marker-end="url(#a)"/>
+  <text class="lm" x="945" y="138">⑤ 回答</text>
+
+  <path class="ln" d="M1075,196 V640 H115 V198" marker-end="url(#a)"/>
+  <text class="lm" x="600" y="630">⑥ 流式返回：进度、正文与图表逐段呈现</text>
+
+  <!-- 依赖 -->
+  <path class="dash" d="M360,198 V488" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="l" x="372" y="330">读取历史</text>
+  <text class="l" x="372" y="350">写回本轮</text>
+
+  <path class="dash" d="M770,432 V488" marker-start="url(#s)" marker-end="url(#a)"/>
+</svg>

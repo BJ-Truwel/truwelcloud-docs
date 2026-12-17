@@ -14,11 +14,8 @@ export const series = {
       children: [
         { text: '智能体', link: '/guide/chat' },
         { text: '小程序', link: '/guide/wechat' },
-        // { text: '注册', link: '/guide/register' },
-        { text: '可视化大屏', link: '/guide/home' },
+        { text: '首页', link: '/guide/home' },
         { text: '核心功能', link: '/guide/data' },
-        // { text: '系统管理', link: '/guide/sys' },
-        // { text: '日志管理', link: '/guide/log' }
       ]
     },
     {
